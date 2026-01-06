@@ -1,0 +1,45 @@
+mkdir Linux_Capstone_Sakshi
+  267  ls
+  268  cd Linux_Capstone_Sakshi
+  269  mkdir -p src/scripts
+  270  tree
+  271  mkdir config logs backup
+  272  tree
+  273  cd logs
+  274  touch system_info.txt
+  275  ls
+  276  date >> system_info.txt
+  277  cat system_info.txt
+  278  free -h >> system_info.txt
+  279  cat system_info.txt
+  280  df -h system_info.txt
+  281  cat system_info.txt
+  282  df -h >> system_info.txt
+  283  cat system_info.txt
+  284  cd ..
+  285  cd config
+  286  touch database.cfg
+  287  chmod 640 database.cfg
+  288  ls -l
+  289  touch secret_key.pem
+  290  ls
+  291  htop
+  292  cd ..
+  293  cd src
+  294  touch active_processes.txt
+  295  ps aux | grep -E "bash|terminal"
+  296  ps aux | grep -E "bash|terminal">active_processes.txt
+  297  cat active_processes.txt
+  298  cd ..
+  299  git init
+  300  sudo apt install git
+  301  git init
+  302  touch .gitignore
+  303  ls
+  304  echo "*.pem">>.gitignore
+  305  touch commands.txt
+  306  ls
+  307  history
+  308  nano commands.txt
+  309  history
+

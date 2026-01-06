@@ -1,0 +1,15 @@
+Tue Jan  6 13:27:11 IST 2026
+               total        used        free      shared  buff/cache   available
+Mem:            29Gi       3.2Gi        25Gi       729Mi       2.5Gi        26Gi
+Swap:          8.0Gi          0B       8.0Gi
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           6.0G  2.4M  6.0G   1% /run
+/dev/nvme0n1p2  468G   18G  427G   4% /
+tmpfs            15G   33M   15G   1% /dev/shm
+efivarfs        374K  224K  146K  61% /sys/firmware/efi/efivars
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs            15G  6.7M   15G   1% /tmp
+/dev/nvme0n1p1  1.1G  6.3M  1.1G   1% /boot/efi
+tmpfs           3.0G  108K  3.0G   1% /run/user/1001

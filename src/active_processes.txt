@@ -1,0 +1,2 @@
+sakshij+    5027  0.0  0.0  20688  6268 pts/0    Ss   12:37   0:00 /usr/bin/bash
+sakshij+    5931  0.0  0.0  18148  2644 pts/0    S+   13:43   0:00 grep --color=auto -E bash|terminal
